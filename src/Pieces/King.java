@@ -1,13 +1,16 @@
 package src.Pieces;
 
 public class King extends Piece {
+
      public King(String Color) {
           super(Color);
      }
 
+     @Override
      public boolean isValidMove(int startX, int startY, int endX, int endY) {
-          // Knight movement code, remember that it moves on both axis
-          return true;
+          if ((Math.abs(startX-endX) == 1) || (Math.abs(startY-endY) == 1) || (((Math.abs(startX - endX) == 1) && (Math.abs(startY - endY) == 1)) ))
+          {return true;}
+          return false;
      }
 
      // Unique method for the king, for checks, and checkmate
