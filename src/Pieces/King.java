@@ -12,7 +12,7 @@ public class King extends Piece {
 
      // Unique method for the king, for checks, and checkmate
      protected boolean is_safe() {
-
+          //!Call this method whenever you check if a move is legal. You can't move pinned pieces.
           return true;
      }
 }
