@@ -5,10 +5,17 @@ class Queen extends Piece {
      public Queen(String Color) {
           super(Color);
      }
-
+     @Override
      public boolean isValidMove(int startX, int startY, int endX, int endY) {
-          // Queen movement code, just a mix of bishop and rook
-          return true;
+          // Queen movement code, just a mix of bishop, king and rook
+          if ((endX - startX) == (endY - startY)) {
+               return true;
+          }
+          if (((startX - endX != 0) && (startY - endY == 0)) || ((startX - endX == 0) && (startY - endY != 0))) {
+               return true;
+          }
+
+          return false;
      }
 
 }
