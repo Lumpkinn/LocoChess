@@ -1,9 +1,10 @@
-package src.Pieces;
+package src.pieces;
 
 class Queen extends Piece {
      //Constructor for the piece.
      public Queen(String Color) {
           super(Color);
+          this.points = 900;
      }
      @Override
      public boolean isValidMove(int startX, int startY, int endX, int endY) {

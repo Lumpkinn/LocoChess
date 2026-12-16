@@ -1,8 +1,9 @@
-package src.Pieces;
+package src.pieces;
 
 class Knight extends Piece {
      public Knight(String Color) {
           super(Color);
+          this.points = 300;
      }
 
      @Override

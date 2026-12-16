@@ -1,4 +1,4 @@
-package src.Pieces;
+package src.pieces;
 
 //*Pawn code
 
@@ -36,7 +36,7 @@ public class Pawn extends Piece {
           {AmountMoved = 2;}
           else
           {AmountMoved = 1;}
-          // !Don't Forget to handle En Passant later!
+          //! Don't Forget to handle En Passant later!
 
           //!There's no capturing implemented yet!!! take care of that, and make a special check condition for it as well!
           // Add in the pawn movement, realistically, it'll just take the color, set it to

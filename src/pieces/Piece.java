@@ -1,4 +1,4 @@
-package src.Pieces;
+package src.pieces;
 public abstract  class Piece
 {
      public String color;
@@ -9,6 +9,8 @@ public abstract  class Piece
           this.color = color;
           this.hasMoved = false;
      }
+
+     public int points = 100;
 
      public abstract boolean isValidMove(int startX, int startY, int endX, int endY);
 

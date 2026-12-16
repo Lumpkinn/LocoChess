@@ -1,10 +1,11 @@
-package src.Pieces;
+package src.pieces;
 
 //* Bishop Code
 class Bishop extends Piece {
      
      public Bishop(String Color) {
           super(Color);
+          this.points = 300;
      }
 
      @Override

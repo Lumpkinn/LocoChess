@@ -1,4 +1,4 @@
-package src.Pieces;
+package src.pieces;
 
 public class King extends Piece {
 

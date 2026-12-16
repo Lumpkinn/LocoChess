@@ -1,8 +1,9 @@
-package src.Pieces;
+package src.pieces;
 
 class Rook extends Piece {
      public Rook(String Color) {
           super(Color);
+          this.points = 700;
      }
      //! Check this later, it should work, as long as i'm not a monumental dumbass
      @Override
