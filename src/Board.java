@@ -7,10 +7,10 @@ public  class Board
      //This variable marks whos moving. True for white, false for black
      protected boolean toMove = true;
      
-     protected Object[][] ChessBoard;
+     protected Space[][] ChessBoard;
      public Board()
      {
-          this.ChessBoard = new Object[7][7];
+          this.ChessBoard = new Space[7][7];
           BoardInit();
      }
      private void BoardInit()
@@ -22,10 +22,15 @@ public  class Board
           {
                case Castling -> {
                     //Handle castling here
-
+                    //!Pseudocode
+                    //*If king.hasMoved == true;
+                    //*King.postion = new.postion
+                    //*rook.position = King.postion
+                    //*King.postion = rook.position
                }:
                case Pin -> {
                  //Pin code here
+
 
                     }:
                case EnPassant -> {
@@ -51,7 +56,7 @@ public  class Board
           PieceColor = "Black";
           backrowPieces[3] = backrowPieces[4];
           for (int i = 0; i < 8; i++){
-               this.ChessBoard[7][i] = backroePieces[i];
+               this.ChessBoard[7][i] = backrowPieces[i];
           }
 
           //Pawns

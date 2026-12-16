@@ -1,4 +1,6 @@
 package src.pieces;
+
+//TODO: Get the best move, and move there
 public abstract  class Piece
 {
      public String color;
@@ -18,4 +20,9 @@ public abstract  class Piece
      {
           return color;
      }
+     //Should I make a better class for the board?
+     
+     // Gets the board, and then checks for the possible postions.
+     public abstract int[][] bestMove(Space[][] board);
+          
 }

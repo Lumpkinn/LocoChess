@@ -1,6 +1,8 @@
 package src.pieces;
 
 class Knight extends Piece {
+
+     
      public Knight(String Color) {
           super(Color);
           this.points = 300;
@@ -12,6 +14,13 @@ class Knight extends Piece {
           if (((Math.abs((startX - endX)) == 3) && (Math.abs((startY - endY)) == 1)) || ((Math.abs((startY - endY)) == 3) && (Math.abs((startX - endX)) == 1)))
           {return true;}
           return false;
+     }
+
+     //cant use an array of object, 
+     @Override
+     protected int[][] bestMove(Object[][] board)
+     {
+
      }
 }
 //*Pseudocode for knight movement

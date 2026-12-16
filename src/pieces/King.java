@@ -2,6 +2,7 @@ package src.pieces;
 
 public class King extends Piece {
 
+     
      public King(String Color) {
           super(Color);
      }
